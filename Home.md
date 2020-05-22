@@ -4,7 +4,7 @@
 
 ![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/logo.png.PNG)
 
-![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/Diagrama1.png)
+![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/Diagrama.png)
 
 ## OBJETIVOS DEL PROGRAMA 
 

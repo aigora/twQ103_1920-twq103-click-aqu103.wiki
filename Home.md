@@ -19,10 +19,12 @@
 
 ## PASO A PASO
 
-1. En el primer menú tienes la opción de crear un usuario registrándote. Además puedes agregar más usuarios que      también se guardarán.
+1. En el primer menú tienes la opción de crear un usuario registrándote. Además puedes agregar más usuarios que      también se guardarán. Además, el usuario no podrá ser menor de 10 años, 
 
 ![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/1.png)
 ![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/10.png)
+![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/12.png)
+![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/14.png)
 
 2. Una vez el usuario ha iniciado sesión aparecen 4 opciones.
 La primera es conocer nuevas recetas, aparecen varios tipos de recetas clasificadas en diferentes tipos, y cada tipo contiene 4 recetas. A su vez cada receta consta de un fichero con la explicación de esta y sus ingredientes.
@@ -40,6 +42,7 @@ La primera es conocer nuevas recetas, aparecen varios tipos de recetas clasifica
     2. Tu quema calórica diaria. Esta opción la hemos calculado a partir de unas fórmulas dependiendo de si el usuario es        mujer y hombre.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/8.png)
+![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/15.png)
 
 5. La cuarta opción son ejercicios efectivos, retos, etc. Cada opción contiene un fichero distinto.
 

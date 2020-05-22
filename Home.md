@@ -24,7 +24,7 @@
 ![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/1.png)
 ![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/10.png)
 ![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/16.png)
-![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/14.png)
+![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/18.png)
 
 2. Una vez el usuario ha iniciado sesión aparecen 4 opciones.
 La primera es conocer nuevas recetas, aparecen varios tipos de recetas clasificadas en diferentes tipos, y cada tipo contiene 4 recetas. A su vez cada receta consta de un fichero con la explicación de esta y sus ingredientes.

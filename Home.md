@@ -29,7 +29,7 @@ La primera es conocer nuevas recetas, aparecen varios tipos de recetas clasifica
 
 ![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/4.png)
 ![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/5.png)
-![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/6.png)
+
 
 3. La segunda opción es el buscador. En esta opción el usuario introduce un alimento y el programa responde si hay recetas disponibles o no con ese alimento que el usuario está buscando.
 

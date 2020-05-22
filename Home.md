@@ -23,7 +23,7 @@
 
 ![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/1.png)
 ![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/10.png)
-![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/12.png)
+![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/16.png)
 ![](https://github.com/aigora/twQ103_1920-twq103-click-aqu103/blob/master/IMAGENES/14.png)
 
 2. Una vez el usuario ha iniciado sesión aparecen 4 opciones.
